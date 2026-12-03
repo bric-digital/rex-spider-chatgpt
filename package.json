@@ -1,6 +1,6 @@
 {
     "name": "@bric/rex-spider-chatgpt",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "description": "ChatGPT plugin for REX spider module.",
     "keywords": [
         "extension",
@@ -32,10 +32,11 @@
         "test:debug": "playwright test --debug",
         "test:headed": "playwright test --headed",
         "test:ui": "playwright test --ui",
-        "test:unit": "playwright test specs/"
+        "test:unit": "playwright test specs/",
+        "release:tag": "node scripts/tag-release.mjs"
     },
     "dependencies": {
-        "@bric/rex-core": "github:bric-digital/rex-core",
+        "@bric/rex-core": "github:bric-digital/rex-core#v0.1.0",
         "@bric/rex-spider": "github:bric-digital/rex-spider",
         "@bric/rex-types": "github:bric-digital/rex-types",
         "@types/bootstrap": "^5.2.11"
